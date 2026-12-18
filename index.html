@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Talking Sheru Bhai</title>
+<link rel="stylesheet" href="game.css"></head><body>
+<main id="world">
+<div id="room"></div><div id="lights"></div><div id="shadow"></div><canvas id="stage"></canvas><div id="effects"></div>
+<div id="hud">
+<header><button id="rank" data-open="Goals"></button><button id="wallet" data-open="Shop"></button><div class="grow"></div><button id="gift" data-open="Goals" aria-label="Gifts"></button><button id="settings" data-open="Settings" aria-label="Settings"></button></header>
+<div id="stats"></div>
+<div id="left" class="rail"></div><div id="right" class="rail"></div>
+<div id="viewbar"><button id="turn">360°</button><button id="zoom">Face</button><button id="type" data-open="Type">Type</button></div>
+<footer></footer>
+</div>
+<div id="bubble" role="status" hidden></div><div id="meter" hidden></div>
+<section id="sheet" hidden><div class="sheetHead"><h1></h1><button id="exit" aria-label="Close">×</button></div><div id="choices"></div></section>
+<section id="activity" hidden></section>
+<div id="toast" role="status" hidden></div>
+<div id="splash"><div id="portrait"></div><strong>Talking<br><b>Sheru Bhai</b></strong><small>Getting ready…</small></div>
+</main>
+<script src="build/three.min.js"></script><script src="texture.js"></script><script src="model.js"></script><script src="motion.js"></script><script src="style.js"></script><script src="app.js"></script><script src="play.js"></script><script src="shop.js"></script><script src="voice.js"></script></body></html>
